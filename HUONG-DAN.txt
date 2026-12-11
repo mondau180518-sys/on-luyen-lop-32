@@ -1,0 +1,19 @@
+HƯỚNG DẪN TẠO FILE .APK (KHÔNG CẦN CÀI PHẦN MỀM LẬP TRÌNH)
+
+Cách 1: Dùng GitHub (miễn phí, tự động build)
+1. Tạo tài khoản tại github.com, bấm New repository, đặt tên bất kỳ (ví dụ on-luyen-lop-3).
+2. Bấm "uploading an existing file", kéo thả TOÀN BỘ nội dung thư mục OnLuyenLop3 sau khi giải nén
+   (gồm thư mục www, thư mục .github, các file package.json, capacitor.config.json, .gitignore).
+   Lưu ý thư mục .github phải được tải lên đủ. Bấm Commit changes.
+3. Vào tab Actions, chọn "Build APK", bấm Run workflow. Chờ khoảng 5 đến 10 phút.
+4. Mở lần chạy vừa xong, kéo xuống mục Artifacts, tải on-luyen-lop-3-apk (file zip), giải nén được app-debug.apk.
+5. Chép file .apk vào điện thoại Android, mở lên để cài. Nếu máy báo chặn, bật "Cài ứng dụng từ nguồn không xác định".
+
+Cách 2: Dùng công cụ đổi web thành app (nhanh nhưng phụ thuộc dịch vụ bên thứ ba)
+Dùng file www/index.html trên các trang như Median.co, WebIntoApp, AppsGeyser.
+
+Cách 3: Không cần .apk
+Mở trang web của ứng dụng trên Chrome điện thoại, bấm menu ba chấm, chọn "Thêm vào màn hình chính".
+
+Ghi chú: ứng dụng lưu sao và điểm ngay trên điện thoại. Chữ đẹp (phông Baloo 2) cần có mạng,
+khi không có mạng ứng dụng vẫn chạy bình thường với phông chữ mặc định.
